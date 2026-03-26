@@ -2028,6 +2028,38 @@ h1 {
   transition: max-height .4s ease;
 }
 
+.global__cta-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.global__btn--secondary a {
+  min-height: 74px;
+  padding: 18px 24px;
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  gap: 18px;
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.18);
+}
+
+.global__btn--secondary a span {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+}
+
+.global__btn--secondary a small {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.74);
+}
+
 @media (min-width: 769px) {
   .why__content-tab.active:hover .tab-content__conts {
     max-height: 2000px;
